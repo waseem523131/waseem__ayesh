@@ -1,0 +1,368 @@
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background: #121212;
+  color: #eee;
+}
+
+
+.header {
+  text-align: center;
+  background: linear-gradient(135deg, #0e5f11, #249b2c);
+  color: white;
+  padding: 30px 20px;
+  border-radius: 0 0 35px 35px;
+}
+ .header h1 {
+  margin: 0;
+  font-size: 40px;
+} 
+ .header p {
+  margin-top: 10px;
+  font-size: 20px;
+} 
+
+
+.navbar {
+  background: #1f1f1f;
+   display: flex;
+  justify-content: center;
+  gap: 30px; 
+  padding: 15px;
+}
+.navbar a {
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.navbar a:hover {
+  color: #03e20a;
+}
+
+/* ===== عناوين الأقسام ===== */
+.section-title {
+  margin: 40px 0 20px;
+  display: flex;
+   justify-content: center;
+  font-size: 26px;
+  color: #068b0a;
+}
+
+/* ===== شبكة المنتجات (صور جنب بعض) ===== */
+.products {
+  display: flex;        
+  flex-wrap: wrap;        
+  gap: 20px;              
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ===== الكروت ===== */
+.card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  width: 250px;          
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4); /*ظل*/
+  transition: 0.03s; /* الارتفاع عن تمرير الماوس*/
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit:cover;      /* يخلي الصور كلها مقصوصة بنفس الحجم */
+  border-radius: 10px;
+}
+
+/* ===== زر الشراء ===== */
+.card button {
+  background: #4CAF50;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer; /* يتغير الموشر الى يد  */
+  transition: 0.3s; 
+}
+.card button:hover {
+  background: #02f10e;
+}
+
+/* ===== حركة الكرت عند المرور ===== */
+.card:hover {
+  transform: translateY(-8px);/* ارتفاع حركة الصوره للاعلى سالب والاسفل موجب */
+  box-shadow: 0 10px 20px rgba(110, 41, 41, 0.9);   
+}
+
+/* ===== الفوتر ===== */
+footer {
+  text-align: center;
+  background: #1f1f1f;
+  padding: 20px;
+  color: #aaa;
+  margin-top: 40px;
+}
+
+/*  indix الهيدر */
+.na_head {
+  text-align: center;
+  background: linear-gradient(135deg, #3f2005, #27021b); 
+  color: white;
+  padding: 40px 20px;
+  border-radius: 25px;
+}
+
+/* الأقسام الرئيسية */
+.main-sections {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+/* تصميم الكروت */
+.section-card {
+  background: #350322; 
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+   transition: transform 0.3s, box-shadow 0.3s;
+}
+.section-card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* زر الانتقال */
+.section-card .btn {
+  padding: 10px 15px;
+  background: #000000;   
+  color: white;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+.section-card .btn:hover {
+  background: #060171;
+}
+
+/* تأثير hover */
+.section-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(255, 254, 254, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .main-sections {
+    flex-direction: column;
+    align-items: center;
+  }
+  .section-card { width: 80%; max-width: 300px; }
+}
+
+
+/* __________login 1_____________ */
+.log {
+    background: linear-gradient(to right, #862907, #03460d);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form {
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3); /*التوهج خلف المربع*/
+    width: 300px;
+}
+
+fieldset {
+    border: none;
+}
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* --- تحسين الصفحة للشاشات الصغيرة --- */
+@media (max-width: 600px) {
+    form {
+        width: 90%; 
+        padding: 20px; 
+    }
+    input[type="text"], input[type="password"], button {
+        width: 100%; 
+        font-size: 14px;
+    }
+}
+
+/* _____________login 2__________________ */
+.loog {
+    background: linear-gradient(to right, #7a26d3, #89053f);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form {
+    width: 350px;
+    max-height: 90vh; /* لا يتجاوز 90% من ارتفاع الشاشة */
+    overflow-y: auto; /* شريط تمرير عمودي عند الحاجة */
+}
+
+legend h2 {
+    color: #333;
+    font-size: 24px;
+    text-align: center;
+}
+
+button {
+    background-color: #2575fc;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #6a11cb;
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 95%;
+        padding: 15px; }
+    input, select, button {
+        font-size: 14px; }
+    legend h2 {
+        font-size: 20px; }
+}
+
+/* _______________about __________________ */
+ .abo {
+    margin: 0;
+    font-family: 'Tahoma', Arial, sans-serif;
+    background: #636161;
+    color: #333;
+}
+
+/* الروابط */
+a {
+    color: #e6038f;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+a:hover {
+    color: #17f503;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 5px; }
+
+    section {
+        padding: 15px; }
+
+    h2 {
+        font-size: 20px; }
+
+    p {
+        font-size: 16px; }
+  }
+
+
+h1.site-title {
+  font-size: clamp(24px, 6vw, 60px);
+  font-weight: 900;
+  background: linear-gradient(270deg, #ff6a00, #ffcc00, #00ffcc, #0099ff, #ff00aa);
+  background-size: 400% 400%; /* لتوسيع التدرج */
+  
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 0.05em;
+  animation: gradientMove 4s linear infinite, wave 3s ease-in-out infinite;
+}
+
+/* حركة التدرج */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* حركة التموج */
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  25% { transform: translateY(-4px); }
+  50% { transform: translateY(2px); }
+  75% { transform: translateY(-3px); }
+}
+
+
+/* تصميم الصفحة */
+.sale {
+    font-family: 'Arial', sans-serif;
+    background-color: #291802;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* عنوان الصفحة */
+h1 {
+    text-align: center;
+    font-size: clamp(24px, 6vw, 40px);
+    font-weight: 900;
+    color: #ff6a00; 
+    margin-top: 30px;
+}
+
+form {
+    width: 50%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #964109;
+    border-radius: 10px;
+}
+
+input[type="text"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+.was{
+  font-size: medium;
+  color: white;
+}
+
+.yyy{
+  font-size: medium;
+  color: white;
+}
